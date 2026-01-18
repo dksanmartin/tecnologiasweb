@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1,0">
+    <title>Evoluciòn HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+ <body class="bg-light">
+
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" alt="Logo" width="30" class="d-inline-block align-text-top me-2">
+                HTML Evolución
+            </a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link active" href="index.html">Inicio</a>
+                <a class="nav-link" href="lineadetiempo.html">Línea de Tiempo</a>
+                <a class="nav-link" href="comparativa.html">Comparativa</a>
+                <a class="nav-link" href="ventajas.html">Ventajas</a>
+                <a class="nav-link" href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-primary text-white text-center py-5 shadow-sm">
+        <div class="container">
+            <h1 class="display-4">Evolución del HTML</h1>
+            <p class="lead">De HTML 1.0 a las maravillas de HTML5</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-md-8">
+                <section class="card border-0 shadow-sm p-4 mb-4">
+                    <h2 class="text-primary">Presentación del Tema</h2>
+                    <p class="text-muted">Este sitio web explora el viaje del lenguaje de Marcado de Hipertexto (HTML) desde 1991 hasta la versión actual, HTML5. Nuestro objetivo es comprender cómo ha evolucionado para satisfacer las demandas web modernas.</p>
+                </section>
+
+                <section class="card border-0 shadow-sm p-4">
+                    <h2 class="text-primary">La Importancia de la Evolución</h2>
+                    <p>La evolución de HTML es crucial porque transformó un lenguaje estático en una herramienta poderosa para crear sitios interactivos, mejorando la <strong>accesibilidad, semántica y funcionalidad</strong>.</p>
+                </section>
+            </div>
+
+            <div class="col-md-4">
+                <aside class="bg-white p-4 rounded shadow-sm">
+                    <h3 class="h5 mb-3">Aprende HTML5</h3>
+                    <div class="ratio ratio-16x9 mb-3">
+                        <video src="video/video.mp4" controls></video>
+                    </div>
+                    <p class="small text-secondary">Este video te ayudará a profundizar tus conocimientos sobre la web moderna.</p>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-4 text-muted">
+        <small>&copy; 2025 Kenedy Sanmartin - Desarrollo Web</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
